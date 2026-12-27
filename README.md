@@ -249,23 +249,36 @@ python textblob_sentences.py
 
 ---
 
-## Project Structure
+## 8. textblob_words.py
+
+A Python program that splits a sentence into words using TextBlob.
+
+### How It Works
+
+The program creates a `TextBlob` object and uses `.words` to split the sentence into individual words.
+
+Text used in the example:
+
+> Life is a matter of choices and every choice you make makes you
+
+### Features
+
+- Splits text into words with `blob.words`
+- Returns a list of words
+- Ignores punctuation
+
+### How to Run
+
+```bash
+python textblob_words.py
+```
+
+### Expected Output
 
 ```
-.
-├── text_blob_noun_phrase.py
-├── textblob_example.py
-├── textblob_pluralize.py
-├── textblob_sentiment.py
-├── textblob_naive_bayes.py
-├── textblob_pos_tags.py
-├── textblob_sentences.py
-└── README.md
+['Life', 'is', 'a', 'matter', 'of', 'choices', 'and', 'every', 'choice', 'you', 'make', 'makes', 'you']
 ```
 
-## Author
-
-Created as a Python learning exercise.
 ---
 
 ## 9. textblob_synsets.py
@@ -300,9 +313,30 @@ Antonyms
 [Lemma('rich.a.01.rich')]
 ```
 
+---
+
+## Project Structure
+
+```
+.
+├── text_blob_noun_phrase.py
+├── textblob_example.py
+├── textblob_pluralize.py
+├── textblob_sentiment.py
+├── textblob_naive_bayes.py
+├── textblob_pos_tags.py
+├── textblob_sentences.py
+├── textblob_words.py
+├── textblob_synsets.py
+└── README.md
+```
+
+## Author
+
+Created as a Python learning exercise.
 
 
-
-
+   
+   
 
 

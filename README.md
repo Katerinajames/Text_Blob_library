@@ -467,3 +467,56 @@ Trigram
 ├── textblob_ngrams.py
 └── README.md
 ```
+---
+
+## 13. textblob_spellcheck.py
+
+A Python program that checks the spelling of a word and suggests corrections using TextBlob.
+
+### How It Works
+
+The program creates a `Word` object for the misspelled word `Facail` and uses `.spellcheck()` to get a list of suggested corrections with confidence scores.
+
+### Features
+
+- Creates a word with `Word("Facail")`
+- Suggests corrections with `word.spellcheck()`
+- Returns each suggestion with a confidence score from 0.0 to 1.0
+- The most likely correction is `Facial`
+
+### How to Run
+
+```bash
+python textblob_spellcheck.py
+```
+
+### Expected Output
+
+```
+[('Facial', 0.57), ('Facile', 0.28), ('Facial', 0.14)]
+```
+
+The exact confidence scores may vary slightly depending on the TextBlob version.
+
+
+## Project Structure
+
+```
+.
+├── text_blob_noun_phrase.py
+├── textblob_example.py
+├── textblob_pluralize.py
+├── textblob_sentiment.py
+├── textblob_naive_bayes.py
+├── textblob_pos_tags.py
+├── textblob_sentences.py
+├── textblob_words.py
+├── textblob_synsets.py
+├── textblob_definitions.py
+├── textblob_lemmatize.py
+├── textblob_ngrams.py
+├── textblob_spellcheck.py
+└── README.md
+```
+
+

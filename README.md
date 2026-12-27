@@ -266,6 +266,41 @@ python textblob_sentences.py
 ## Author
 
 Created as a Python learning exercise.
+---
+
+## 9. textblob_synsets.py
+
+A Python program that finds synonyms and antonyms of a word using TextBlob and WordNet.
+
+### How It Works
+
+The program creates a `Word` object for the word `poor`, finds its synsets (sets of synonyms for each meaning), gets the lemmas of the first synset, and then finds its antonyms.
+
+### Features
+
+- Finds all meanings of a word with `word.synsets`
+- Gets lemmas with `.lemmas()`
+- Finds antonyms with `.antonyms()`
+- Example: `poor` -> antonym `rich`
+
+### How to Run
+
+```bash
+python textblob_synsets.py
+```
+
+### Expected Output
+
+```
+Sets of Synonyms
+[Synset('poor.a.01'), Synset('poor.a.02'), Synset('poor.a.03'), Synset('poor.a.04'), Synset('poor.a.05'), Synset('poor.a.06'), Synset('poor.n.01'), Synset('poor.s.01')]
+Lemmas
+[Lemma('poor.a.01.poor')]
+Antonyms
+[Lemma('rich.a.01.rich')]
+```
+
+
 
 
 

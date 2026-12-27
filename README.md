@@ -1,3 +1,4 @@
+
 # TextBlob Examples
 
 Simple Python examples that demonstrate basic Natural Language Processing (NLP) using the TextBlob library.
@@ -111,6 +112,41 @@ The plural of house is houses
 
 ---
 
+## 4. textblob_sentiment.py
+
+A Python program that analyzes the sentiment of a sentence using TextBlob.
+
+### How It Works
+
+The program creates a `TextBlob` object from a sentence and prints its sentiment.
+
+Text used in the example:
+
+> I love reading detective stories
+
+### Features
+
+- Analyzes sentiment with `blob.sentiment`
+    - `polarity`: -1.0 (negative) to 1.0 (positive)
+    - `subjectivity`: 0.0 (objective) to 1.0 (subjective)
+- Detects positive sentiment from the word `love`
+
+### How to Run
+
+```bash
+python textblob_sentiment.py
+```
+
+### Expected Output
+
+```
+Sentiment(polarity=0.5, subjectivity=0.6)
+```
+
+The polarity is positive because of the word `love`, and the subjectivity is high because the sentence expresses a personal opinion.
+
+---
+
 ## Project Structure
 
 ```
@@ -118,10 +154,13 @@ The plural of house is houses
 ├── text_blob_noun_phrase.py
 ├── textblob_example.py
 ├── textblob_pluralize.py
+├── textblob_sentiment.py
 └── README.md
 ```
 
 ## Author
 
 Created as a Python learning exercise.
+
+
 

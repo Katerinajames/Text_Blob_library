@@ -182,6 +182,42 @@ The exact probabilities may vary slightly depending on the TextBlob version. The
 
 ---
 
+## 6. textblob_pos_tags.py
+
+A Python program that performs Part-of-Speech (POS) tagging using TextBlob.
+
+### How It Works
+
+The program creates a `TextBlob` object and uses `.tags` to identify the part of speech of each word.
+
+Text used in the example:
+
+> Python language is a general-purpose programming language.
+
+### Features
+
+- Identifies parts of speech with `blob.tags`
+- Common tags:
+    - `NNP`: Proper noun
+    - `NN`: Noun
+    - `VBZ`: Verb, 3rd person singular present
+    - `DT`: Determiner
+    - `JJ`: Adjective
+
+### How to Run
+
+```bash
+python textblob_pos_tags.py
+```
+
+### Expected Output
+
+```
+[('Python', 'NNP'), ('language', 'NN'), ('is', 'VBZ'), ('a', 'DT'), ('general-purpose', 'JJ'), ('programming', 'NN'), ('language', 'NN')]
+```
+
+---
+
 ## Project Structure
 
 ```
@@ -191,10 +227,10 @@ The exact probabilities may vary slightly depending on the TextBlob version. The
 ├── textblob_pluralize.py
 ├── textblob_sentiment.py
 ├── textblob_naive_bayes.py
+├── textblob_pos_tags.py
 └── README.md
 ```
 
 ## Author
 
 Created as a Python learning exercise.
-

@@ -1,7 +1,7 @@
-from textblob import TextBlob
-from textblob import Word 
-w = Word("Facail") 
-print(w.spellcheck()) 
+from textblob import Word
+
+word = Word("Facail")
+print(word.spellcheck())
 
 
 

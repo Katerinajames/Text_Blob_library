@@ -1,9 +1,9 @@
 
-from textblob import Word 
-b=Word("revolution")
-print(b.definitions)
+from textblob import Word
 
-
+word = Word("revolution")
+for definition in word.definitions:
+    print("-", definition)
 
 
 

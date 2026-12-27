@@ -1,4 +1,3 @@
-
 # TextBlob Examples
 
 Simple Python examples that demonstrate basic Natural Language Processing (NLP) using the TextBlob library.
@@ -267,3 +266,8 @@ python textblob_sentences.py
 ## Author
 
 Created as a Python learning exercise.
+
+
+
+
+

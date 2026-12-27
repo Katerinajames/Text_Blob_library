@@ -412,4 +412,58 @@ go
 ├── textblob_lemmatize.py
 └── README.md
 ```
+---
 
+## 12. textblob_ngrams.py
+
+A Python program that generates n-grams from a sentence using TextBlob.
+
+### How It Works
+
+The program creates a `TextBlob` object and uses `.ngrams()` to generate unigrams (n=1), bigrams (n=2), and trigrams (n=3).
+
+Text used in the example:
+
+> N-grams enhance language processing tasks.
+
+### Features
+
+- Generates unigrams with `blob.ngrams(n=1)`
+- Generates bigrams with `blob.ngrams(n=2)`
+- Generates trigrams with `blob.ngrams(n=3)`
+- N-grams overlap, e.g. `language` appears in multiple bigrams
+
+### How to Run
+
+```bash
+python textblob_ngrams.py
+```
+
+### Expected Output
+
+```
+Unigram
+[('N-grams',), ('enhance',), ('language',), ('processing',), ('tasks',)]
+Bigram
+[('N-grams', 'enhance'), ('enhance', 'language'), ('language', 'processing'), ('processing', 'tasks')]
+Trigram
+[('N-grams', 'enhance', 'language'), ('enhance', 'language', 'processing'), ('language', 'processing', 'tasks')]
+```
+## Project Structure
+
+```
+.
+├── text_blob_noun_phrase.py
+├── textblob_example.py
+├── textblob_pluralize.py
+├── textblob_sentiment.py
+├── textblob_naive_bayes.py
+├── textblob_pos_tags.py
+├── textblob_sentences.py
+├── textblob_words.py
+├── textblob_synsets.py
+├── textblob_definitions.py
+├── textblob_lemmatize.py
+├── textblob_ngrams.py
+└── README.md
+```

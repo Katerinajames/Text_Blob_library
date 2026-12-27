@@ -1,6 +1,7 @@
-# TextBlob Noun Phrases Example( text_blob_noun_phrase.py)
 
-Simple example that extracts noun phrases from a sentence using the TextBlob library.
+# TextBlob Examples
+
+Simple Python examples that demonstrate basic Natural Language Processing (NLP) using the TextBlob library.
 
 ## Requirements
 
@@ -11,25 +12,87 @@ Simple example that extracts noun phrases from a sentence using the TextBlob lib
 
 ```bash
 pip install textblob
+```
 
-How to Run
-bash
+---
 
-python noun_phrases_example.py
+## 1. text_blob_noun_phrase.py
 
-Expected Output
+Extracts noun phrases from a sentence using TextBlob.
 
+### How to Run
+
+```bash
+python text_blob_noun_phrase.py
+```
+
+### Expected Output
+
+```
 Noun phrases: ['deep meaning', 'certain poems']
-
 Words: ['The', 'difficulty', 'to', 'understand', 'the', 'deep', 'meaning', 'of', 'certain', 'poems', 'is', 'immense']
 Sentences: [Sentence("The difficulty to understand the deep meaning of certain poems is immense")]
 Sentiment (Polarity): 0.0
+```
 
-Description
+### Description
 
 This script demonstrates how to:
 
-    Create a TextBlob object from a text string
-    Extract noun phrases using .noun_phrases
-    Access words, sentences, and basic sentiment analysis
+- Create a `TextBlob` object from a text string
+- Extract noun phrases using `.noun_phrases`
+- Access words, sentences, and basic sentiment analysis
 
+---
+
+## 2. textblob_example.py (text_blob_object.py)
+
+A Python program that demonstrates basic Natural Language Processing (NLP) using the TextBlob library.
+
+### How It Works
+
+The program creates a `TextBlob` object from a sentence and then extracts information from the text, such as noun phrases, individual words, and sentiment.
+
+Text used in the example:
+
+> Python language is a general-purpose programming language.
+
+### Features
+
+- Extracts noun phrases with `blob.noun_phrases`
+- Splits the text into words with `blob.words`
+- Analyzes sentiment with `blob.sentiment`
+    - `polarity`: -1.0 (negative) to 1.0 (positive)
+    - `subjectivity`: 0.0 (objective) to 1.0 (subjective)
+
+### How to Run
+
+```bash
+python textblob_example.py
+```
+
+### Expected Output
+
+```
+Text: Python language is a general-purpose programming language.
+Noun phrases: ['python language', 'general-purpose programming language']
+Words: ['Python', 'language', 'is', 'a', 'general-purpose', 'programming', 'language']
+Sentiment: Sentiment(polarity=0.0, subjectivity=0.0)
+```
+
+The sentiment is neutral because the sentence is factual and does not contain positive or negative words.
+
+---
+
+## Project Structure
+
+```
+.
+├── text_blob_noun_phrase.py
+├── textblob_example.py
+└── README.md
+```
+
+## Author
+
+Created as a Python learning exercise.

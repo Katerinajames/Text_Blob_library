@@ -361,8 +361,55 @@ python textblob_definitions.py
 
 ```
 ['a drastic and far-reaching change in ways of thinking and behaving', 'the overthrow of a government by those who are governed', 'a single complete turn (axial or orbital)']
-```
-   
-   
 
+
+
+
+```
+ ---
+
+## 11. textblob_lemmatize.py
+
+A Python program that lemmatizes a word using TextBlob, converting it to its base form.
+
+### How It Works
+
+The program creates a `Word` object for the word `went` and uses `.lemmatize("v")` to convert it to its base verb form. The `"v"` argument indicates that the word is a verb.
+
+### Features
+
+- Creates a word with `Word("went")`
+- Converts a word to its base form with `.lemmatize()`
+- Uses `"v"` for verbs, e.g. `went` -> `go`, `ran` -> `run`
+- Without an argument, it treats the word as a noun, e.g. `children` -> `child`
+
+### How to Run
+
+```bash
+python textblob_lemmatize.py
+```
+
+### Expected Output
+
+```
+go
+```  
+   
+## Project Structure
+
+```
+.
+├── text_blob_noun_phrase.py
+├── textblob_example.py
+├── textblob_pluralize.py
+├── textblob_sentiment.py
+├── textblob_naive_bayes.py
+├── textblob_pos_tags.py
+├── textblob_sentences.py
+├── textblob_words.py
+├── textblob_synsets.py
+├── textblob_definitions.py
+├── textblob_lemmatize.py
+└── README.md
+```
 

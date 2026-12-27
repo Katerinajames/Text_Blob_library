@@ -1,4 +1,3 @@
-
 # TextBlob Examples
 
 Simple Python examples that demonstrate basic Natural Language Processing (NLP) using the TextBlob library.
@@ -45,7 +44,7 @@ This script demonstrates how to:
 
 ---
 
-## 2. textblob_example.py (text_blob_object.py)
+## 2. textblob_example.py
 
 A Python program that demonstrates basic Natural Language Processing (NLP) using the TextBlob library.
 
@@ -84,15 +83,45 @@ The sentiment is neutral because the sentence is factual and does not contain po
 
 ---
 
+## 3. textblob_pluralize.py
+
+A Python program that converts a singular English word to its plural form using TextBlob.
+
+### How It Works
+
+The program creates a `Word` object and uses the `.pluralize()` method to get the plural form of the word.
+
+### Features
+
+- Creates a word with `Word("house")`
+- Converts singular to plural with `.pluralize()`
+- Works with regular and irregular plurals, e.g. `child` -> `children`, `mouse` -> `mice`
+
+### How to Run
+
+```bash
+python textblob_pluralize.py
+```
+
+### Expected Output
+
+```
+The plural of house is houses
+```
+
+---
+
 ## Project Structure
 
 ```
 .
 ├── text_blob_noun_phrase.py
 ├── textblob_example.py
+├── textblob_pluralize.py
 └── README.md
 ```
 
 ## Author
 
 Created as a Python learning exercise.
+

@@ -218,6 +218,38 @@ python textblob_pos_tags.py
 
 ---
 
+## 7. textblob_sentences.py
+
+A Python program that splits a text into sentences using TextBlob.
+
+### How It Works
+
+The program creates a `TextBlob` object from a multi-sentence text and uses `.sentences` to split it into individual sentences.
+
+Text used in the example:
+
+> Life is a matter of choices and every choice you make makes you. Happiness is a matter of perspective.
+
+### Features
+
+- Uses triple quotes for multi-line text
+- Splits text into sentences with `blob.sentences`
+- Returns a list of `Sentence` objects
+
+### How to Run
+
+```bash
+python textblob_sentences.py
+```
+
+### Expected Output
+
+```
+[Sentence("Life is a matter of choices and every choice you make makes you."), Sentence("Happiness is a matter of perspective.")]
+```
+
+---
+
 ## Project Structure
 
 ```
@@ -228,6 +260,7 @@ python textblob_pos_tags.py
 ├── textblob_sentiment.py
 ├── textblob_naive_bayes.py
 ├── textblob_pos_tags.py
+├── textblob_sentences.py
 └── README.md
 ```
 

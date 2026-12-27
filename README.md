@@ -12,6 +12,7 @@ Simple Python examples that demonstrate basic Natural Language Processing (NLP) 
 
 ```bash
 pip install textblob
+python -m textblob.download_corpora
 ```
 
 ---
@@ -147,6 +148,40 @@ The polarity is positive because of the word `love`, and the subjectivity is hig
 
 ---
 
+## 5. textblob_naive_bayes.py
+
+A Python program that analyzes sentiment using the Naive Bayes analyzer from TextBlob.
+
+### How It Works
+
+The program creates a `TextBlob` object with `NaiveBayesAnalyzer` and classifies the sentence as positive or negative.
+
+Text used in the example:
+
+> It is a rainy day and fortunately I do not have to go to work!!!!!
+
+### Features
+
+- Uses `NaiveBayesAnalyzer` from `textblob.sentiments`
+- Classifies sentiment as `pos` (positive) or `neg` (negative)
+- Returns probabilities with `p_pos` and `p_neg`
+
+### How to Run
+
+```bash
+python textblob_naive_bayes.py
+```
+
+### Expected Output
+
+```
+Sentiment(classification='pos', p_pos=0.99, p_neg=0.01)
+```
+
+The exact probabilities may vary slightly depending on the TextBlob version. The sentence is classified as positive mainly because of the word `fortunately`.
+
+---
+
 ## Project Structure
 
 ```
@@ -155,12 +190,11 @@ The polarity is positive because of the word `love`, and the subjectivity is hig
 ├── textblob_example.py
 ├── textblob_pluralize.py
 ├── textblob_sentiment.py
+├── textblob_naive_bayes.py
 └── README.md
 ```
 
 ## Author
 
 Created as a Python learning exercise.
-
-
 

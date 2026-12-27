@@ -335,7 +335,33 @@ Antonyms
 
 Created as a Python learning exercise.
 
+---
 
+## 10. textblob_definitions.py
+
+A Python program that finds the definitions of a word using TextBlob and WordNet.
+
+### How It Works
+
+The program creates a `Word` object for the word `revolution` and uses `.definitions` to get all its meanings from WordNet.
+
+### Features
+
+- Creates a word with `Word("revolution")`
+- Finds definitions with `word.definitions`
+- Returns a list of definitions for the different meanings of the word
+
+### How to Run
+
+```bash
+python textblob_definitions.py
+```
+
+### Expected Output
+
+```
+['a drastic and far-reaching change in ways of thinking and behaving', 'the overthrow of a government by those who are governed', 'a single complete turn (axial or orbital)']
+```
    
    
 

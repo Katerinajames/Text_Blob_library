@@ -660,6 +660,51 @@ python textblob_friend_synsets.py
 `## Project Structure
 
 ```
+
+---
+
+## 17. textblob_friend_definitions.py
+
+A Python program that prints the definitions of all synsets of a word using TextBlob and WordNet.
+
+### How It Works
+
+The program gets the synsets of the word `friend` with `Word("friend").synsets`, prints the list, and then loops through each synset to print its definition with `.definition()`.
+
+### Features
+
+- Gets synsets with `Word("friend").synsets`
+- Loops through synsets with a `for` loop
+- Prints each definition with `synset.definition()`
+- Uses `"\n"` to add a blank line between definitions
+
+### How to Run
+
+```bash
+python textblob_friend_definitions.py
+```
+
+### Expected Output
+
+```
+[Synset('friend.n.01'), Synset('friend.n.02'), Synset('friend.n.03'), Synset('friend.n.04'), Synset('friend.n.05'), Synset('friend.v.01')]
+
+a person you know well and regard with affection and trust
+
+an associate who provides assistance
+
+a person with whom you are acquainted
+
+a person who backs a politician or a team etc.
+
+a member of the Religious Society of Friends founded by George Fox (the Quakers)
+
+be friends with; be on friendly terms with
+```
+
+## Project Structure
+
+```
 .
 ├── text_blob_noun_phrase.py
 ├── textblob_example.py
@@ -677,5 +722,11 @@ python textblob_friend_synsets.py
 ├── textblob_stem.py
 ├── textblob_stopwords.py
 ├── textblob_friend_synsets.py
+├── textblob_friend_definitions.py
 └── README.md
-`````
+```
+
+
+
+
+

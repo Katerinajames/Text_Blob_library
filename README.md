@@ -570,5 +570,63 @@ python textblob_stem.py
 ├── textblob_stem.py
 └── README.md
 ```
+---
 
+## 15. textblob_stopwords.py
 
+A Python program that removes English stopwords from a sentence using NLTK and TextBlob.
+
+### How It Works
+
+The program loads the English stopwords from NLTK, splits the sentence into words with TextBlob, and prints only the words that are not stopwords. It uses `.lower()` so that words with a capital letter, e.g. `It`, are also removed.
+
+Text used in the example:
+
+> It is an extremely difficult lesson.
+
+### Features
+
+- Loads stopwords with `stopwords.words('english')`
+- Splits text into words with `blob.words`
+- Removes common words such as `it`, `is`, and `an`
+- Keeps only words with meaning
+
+### Requirements
+
+```python
+import nltk
+nltk.download('stopwords')
+```
+
+### How to Run
+
+```bash
+python textblob_stopwords.py
+```
+
+### Expected Output
+
+```
+extremely difficult lesson
+```
+## Project Structure
+
+```
+.
+├── text_blob_noun_phrase.py
+├── textblob_example.py
+├── textblob_pluralize.py
+├── textblob_sentiment.py
+├── textblob_naive_bayes.py
+├── textblob_pos_tags.py
+├── textblob_sentences.py
+├── textblob_words.py
+├── textblob_synsets.py
+├── textblob_definitions.py
+├── textblob_lemmatize.py
+├── textblob_ngrams.py
+├── textblob_spellcheck.py
+├── textblob_stem.py
+├── textblob_stopwords.py
+└── README.md
+```

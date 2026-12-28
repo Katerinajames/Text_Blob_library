@@ -630,3 +630,52 @@ extremely difficult lesson
 ├── textblob_stopwords.py
 └── README.md
 ```
+---
+
+## 16. textblob_friend_synsets.py
+
+A Python program that finds the synsets of a word using TextBlob and WordNet.
+
+### How It Works
+
+The program creates a `Word` object for the word `friend` and uses `.synsets` to get all its meanings from WordNet.
+
+### Features
+
+- Creates a word with `Word("friend")`
+- Finds synsets with `word.synsets`
+- `n` indicates a noun meaning, `v` indicates a verb meaning
+- The word `friend` has 5 noun meanings and 1 verb meaning
+
+### How to Run
+
+```bash
+python textblob_friend_synsets.py
+```
+
+### Expected Output
+
+```
+[Synset('friend.n.01'), Synset('friend.n.02'), Synset('friend.n.03'), Synset('friend.n.04'), Synset('friend.n.05'), Synset('friend.v.01')]
+`## Project Structure
+
+```
+.
+├── text_blob_noun_phrase.py
+├── textblob_example.py
+├── textblob_pluralize.py
+├── textblob_sentiment.py
+├── textblob_naive_bayes.py
+├── textblob_pos_tags.py
+├── textblob_sentences.py
+├── textblob_words.py
+├── textblob_synsets.py
+├── textblob_definitions.py
+├── textblob_lemmatize.py
+├── textblob_ngrams.py
+├── textblob_spellcheck.py
+├── textblob_stem.py
+├── textblob_stopwords.py
+├── textblob_friend_synsets.py
+└── README.md
+`````

@@ -518,5 +518,57 @@ The exact confidence scores may vary slightly depending on the TextBlob version.
 ├── textblob_spellcheck.py
 └── README.md
 ```
+---
+
+## 14. textblob_stem.py
+
+A Python program that stems a word using TextBlob, reducing it to its root form by removing its ending.
+
+### How It Works
+
+The program creates a `TextBlob` object, gets its words with `.words`, and uses `.stem()` to stem them.
+
+Word used in the example:
+
+> universities
+
+### Features
+
+- Gets words with `TextBlob("universities").words`
+- Stems words with `.stem()`
+- Returns a list, e.g. `['univers']`
+- Stemming simply cuts the ending, so the result is not always a real word, unlike lemmatization which returns `university`
+
+### How to Run
+
+```bash
+python textblob_stem.py
+```
+
+### Expected Output
+
+```
+['univers']
+```
+## Project Structure
+
+```
+.
+├── text_blob_noun_phrase.py
+├── textblob_example.py
+├── textblob_pluralize.py
+├── textblob_sentiment.py
+├── textblob_naive_bayes.py
+├── textblob_pos_tags.py
+├── textblob_sentences.py
+├── textblob_words.py
+├── textblob_synsets.py
+├── textblob_definitions.py
+├── textblob_lemmatize.py
+├── textblob_ngrams.py
+├── textblob_spellcheck.py
+├── textblob_stem.py
+└── README.md
+```
 
 

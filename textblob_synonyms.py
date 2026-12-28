@@ -1,7 +1,8 @@
 
-from textblob import Word 
-b=Word("friend")
-print(b.synsets)
+from textblob import Word
+
+word = Word("friend")
+print(word.synsets)
 
 
 
